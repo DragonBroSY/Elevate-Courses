@@ -23,4 +23,7 @@
 - ![[Pasted image 20261130162638.png]]
 - ![[Pasted image 20261130162933.png]]![[Pasted image 20261130163217.png]]![[Pasted image 20261130163335.png]]Toss-up is like 'either or'
 - ![[Pasted image 20261130164014.png]]
+- ![[Pasted image 20261130165147.png]]
+- ![[Pasted image 20261130165206.png]]
+- ![[Pasted image 20261130165441.png]]
 - 
