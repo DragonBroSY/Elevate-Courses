@@ -3,7 +3,7 @@ layout: note
 title: "Elevate — Course Index"
 date: 2026-03-13
 topics: "index, course overview, flight training"
-source_hash: 36b3bbc74442
+source_hash: b1268603240e
 ---
 
 [Flightline](flightline)
@@ -23,5 +23,5 @@ Make a note of something, [create a link](create-a-link), or try [the Importer](
 # IFR
 [IFR-Elevates](ifr-elevates)
 
-
- 
+## CFI
+[CFI Day 1](cfi-day-1)
