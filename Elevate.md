@@ -22,5 +22,5 @@ Make a note of something, [[create a link]], or try [the Importer](https://help.
 # IFR
 [[IFR-Elevates]]
 
-
- 
+## CFI
+[[CFI Day 1]]
