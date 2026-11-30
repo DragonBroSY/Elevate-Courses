@@ -8,4 +8,5 @@
 	- objective, clear, conciese
 	- ![[Pasted image 20261130124424.png]]
 - ![[Pasted image 20261130124608.png]]
-- ![[Pasted image 20261130125116.png]]![[Pasted image 20261130125139.png]]
+- ![[Pasted image 20261130125116.png]]![[Pasted image 20261130125139.png]]![[Pasted image 20261130141937.png]]
+- 
