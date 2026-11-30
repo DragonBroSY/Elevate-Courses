@@ -9,4 +9,6 @@
 	- ![[Pasted image 20261130124424.png]]
 - ![[Pasted image 20261130124608.png]]
 - ![[Pasted image 20261130125116.png]]![[Pasted image 20261130125139.png]]![[Pasted image 20261130141937.png]]
+- ![[Pasted image 20261130143258.png]]
+- ![[Pasted image 20261130144148.png]]
 - 
