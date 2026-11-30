@@ -1,4 +1,11 @@
 ![[Pasted image 20261130121520.png]]
 ![[Pasted image 20261130121614.png]]
 ![[Pasted image 20261130122355.png]]
-![[Pasted image 20261130122901.png]]
+![[Pasted image 20261130122901.png]]![[Pasted image 20261130124129.png]]
+- AMO:
+	- attention getter, a joke
+	- motivation
+	- objective, clear, conciese
+	- ![[Pasted image 20261130124424.png]]
+- ![[Pasted image 20261130124608.png]]
+- ![[Pasted image 20261130125116.png]]![[Pasted image 20261130125139.png]]
