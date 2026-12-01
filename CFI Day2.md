@@ -1,1 +1,3 @@
+- The learning process
+- ![[Pasted image 20261201102602.png]]
 - 
