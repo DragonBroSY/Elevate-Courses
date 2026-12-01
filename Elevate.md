@@ -24,3 +24,4 @@ Make a note of something, [[create a link]], or try [the Importer](https://help.
 
 ## CFI
 [[CFI Day 1]]
+[[CFI Day2]]
