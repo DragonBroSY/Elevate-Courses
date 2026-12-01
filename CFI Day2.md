@@ -12,5 +12,6 @@
 - ![[Pasted image 20261201161858.png]]
 - ![[Pasted image 20261201161932.png]]
 - must have pos static stability for dynamic stability
-- 
-- 
+- ![[Pasted image 20261201163121.png]]
+- force greater than 1G=lift+inertia
+- ![[Pasted image 20261201163340.png]]
