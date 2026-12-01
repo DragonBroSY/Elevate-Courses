@@ -8,5 +8,9 @@
 - ![[Pasted image 20261201122130.png]]
 - ![[Pasted image 20261201122444.png]]![[Pasted image 20261201122616.png]]![[Pasted image 20261201122819.png]]![[Pasted image 20261201123102.png]]![[Pasted image 20261201123702.png]]![[Pasted image 20261201123858.png]]![[Pasted image 20261201124129.png]]![[Pasted image 20261201124434.png]]![[Pasted image 20261201124600.png]]![[Pasted image 20261201124927.png]]![[Pasted image 20261201125210.png]]![[Pasted image 20261201125354.png]]![[Pasted image 20261201125526.png]]![[Pasted image 20261201125807.png]]![[Pasted image 20261201125956.png]]![[Pasted image 20261201143151.png]]![[Pasted image 20261201144517.png]]![[Pasted image 20261201145325.png]]Defense Mech: mental and 
 - ![[Pasted image 20261201150520.png]]![[Pasted image 20261201150920.png]]![[Pasted image 20261201152047.png]]![[Pasted image 20261201152952.png]]![[Pasted image 20261201153419.png]]![[Pasted image 20261201153517.png]]balloon is the symbol, abstractions (a little bit of power, a touch of nose down)![[Pasted image 20261201154437.png]][Incorrect Lift Theory](https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/wrong1.html)
+- ![[Pasted image 20261201161009.png]]
+- ![[Pasted image 20261201161858.png]]
+- ![[Pasted image 20261201161932.png]]
+- must have pos static stability for dynamic stability
 - 
 - 
