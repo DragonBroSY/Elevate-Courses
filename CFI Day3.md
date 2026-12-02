@@ -34,3 +34,4 @@
 - ![[Pasted image 20261202153914.png]]
 - A1, A78
 - ex: pvt SEL->comm MEL: a1, a2, a38, a39, 76 NO 78
+- ex: 
