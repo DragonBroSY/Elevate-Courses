@@ -8,4 +8,14 @@
 - ![[Pasted image 20261202125022.png]]
 - ![[Pasted image 20261202125146.png]]
 - ![[Pasted image 20261202125348.png]]
-- 
+- endorsement is valid only for 90days (61.87n) solo for each additional 90 days (61.87p) - only valid for 90 days, again
+- BCN (87b, 87c, 87n) 'TIM loves BCN'
+- ![[Pasted image 20261202142208.png]]
+- ![[Pasted image 20261202142741.png]]
+- ![[Pasted image 20261202143120.png]]
+- ![[Pasted image 20261202144021.png]]
+- 61.93c3- issued EVERY flight
+- ![[Pasted image 20261202144846.png]]
+- ![[Pasted image 20261202144930.png]]
+- 14CFR Subpart E: PVT pilots - ![[Pasted image 20261202145145.png]]
+- ![[Pasted image 20261202145301.png]]![[Pasted image 20261202145357.png]]![[Pasted image 20261202145407.png]]![[Pasted image 20261202145444.png]]![[Pasted image 20261202145514.png]]![[Pasted image 20261202145609.png]]![[Pasted image 20261202145659.png]]![[Pasted image 20261202145717.png]]
