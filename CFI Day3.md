@@ -1,1 +1,1 @@
-![[Pasted image 20261202111405.png]]
+![[Pasted image 20261202111405.png]]![[Pasted image 20261202112741.png]]![[Pasted image 20261202113219.png]]![[Pasted image 20261202113705.png]]![[Pasted image 20261202113808.png]]![[Pasted image 20261202113827.png]]![[Pasted image 20261202113931.png]]![[Pasted image 20261202114145.png]]![[Pasted image 20261202114444.png]]![[Pasted image 20261202115142.png]]![[Pasted image 20261202120141.png]]![[Pasted image 20261202120200.png]]![[Pasted image 20261202120225.png]]![[Pasted image 20261202120300.png]]
