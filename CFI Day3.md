@@ -35,3 +35,18 @@
 - A1, A78
 - ex: pvt SEL->comm MEL: a1, a2, a38, a39, 76 NO 78
 - ex: atp rotor->comm sel: 1, 76, 78
+- ![[Pasted image 20261202164559.png]]
+- ![[Pasted image 20261202164813.png]]
+- ![[Pasted image 20261202165035.png]]
+- ![[Pasted image 20261202165126.png]]
+- ![[Pasted image 20261202165157.png]]
+- ![[Pasted image 20261202165244.png]]
+- ![[Pasted image 20261202165350.png]]
+- duty time: 8 hours of training in 24hours
+- ![[Pasted image 20261202165826.png]]
+- ![[Pasted image 20261202165917.png]]
+- 3-4 months before renewal is good rule
+- ![[Pasted image 20261202170122.png]]
+- ![[Pasted image 20261202170416.png]]
+- Three months or less, take FERC
+- 
