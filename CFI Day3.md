@@ -19,3 +19,18 @@
 - ![[Pasted image 20261202144930.png]]
 - 14CFR Subpart E: PVT pilots - ![[Pasted image 20261202145145.png]]
 - ![[Pasted image 20261202145301.png]]![[Pasted image 20261202145357.png]]![[Pasted image 20261202145407.png]]![[Pasted image 20261202145444.png]]![[Pasted image 20261202145514.png]]![[Pasted image 20261202145609.png]]![[Pasted image 20261202145659.png]]![[Pasted image 20261202145717.png]]
+- CM Pilots:
+![[Pasted image 20261202151015.png]]
+- ![[Pasted image 20261202151341.png]]
+- 61.125b 1, 2, 3, etc
+- ![[Pasted image 20261202151755.png]]
+- ![[Pasted image 20261202151940.png]]
+- ![[Pasted image 20261202152004.png]]
+- ![[Pasted image 20261202152740.png]]
+- ![[Pasted image 20261202153006.png]]
+- Private inst pilot taking commercial check (prereq for practical test): 
+- ![[Pasted image 20261202153646.png]]![[Pasted image 20261202153328.png]]
+- ![[Pasted image 20261202153346.png]]![[Pasted image 20261202153704.png]]
+- ![[Pasted image 20261202153914.png]]
+- A1, A78
+- ex: pvt SEL->comm MEL: a1, a2, a38, a39, 76 NO 78
