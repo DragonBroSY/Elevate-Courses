@@ -3,7 +3,7 @@ layout: note
 title: "Flightline Reference"
 date: 2026-03-18
 topics: "Checklists, maneuvers, session debrief notes"
-source_hash: b4c42ceabd80
+source_hash: 0bcba06b89cb
 ---
 
 ![Archer-cockpit.jpg](../assets/Archer-cockpit.jpg)
@@ -668,5 +668,5 @@ App checklist:
 - Vmc Demo: recovery-88kts then scissor MP to 20", don't let off the rudder or aileron on recovery to maintain HDG
 - shutdown eng: stop at identify/verify, assess altitude, if above troubleshoot, if below simulate feather/idlecutoff
 - SE App: can't pitch up to hold altutude, a/s=88kts is more important (stay 75' high on all assigned altitude for buffer), ctaf calls, watch gps for turning countdowns
-- 
 
+![Pasted image 20261203172936.png](../assets/Pasted%20image%2020261203172936.png)
