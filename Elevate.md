@@ -26,3 +26,6 @@ Make a note of something, [[create a link]], or try [the Importer](https://help.
 [[CFI Day 1]]
 [[CFI Day2]]
 [[CFI Day3]]
+
+![[Pasted image 20261204174137.png]]
+![[Pasted image 20261204174618.png]]
