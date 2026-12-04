@@ -3,7 +3,7 @@ layout: note
 title: "Elevate — Course Index"
 date: 2026-03-13
 topics: "index, course overview, flight training"
-source_hash: a2303d89a105
+source_hash: b6de98237ae7
 ---
 
 [Flightline](flightline)
@@ -27,3 +27,6 @@ Make a note of something, [create a link](create-a-link), or try [the Importer](
 [CFI Day 1](cfi-day-1)
 [CFI Day2](cfi-day2)
 [CFI Day3](cfi-day3)
+
+![Pasted image 20261204174137.png](../assets/Pasted%20image%2020261204174137.png)
+![Pasted image 20261204174618.png](../assets/Pasted%20image%2020261204174618.png)
