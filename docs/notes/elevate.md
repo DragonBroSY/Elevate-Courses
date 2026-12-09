@@ -3,7 +3,7 @@ layout: note
 title: "Elevate — Course Index"
 date: 2026-03-13
 topics: "index, course overview, flight training"
-source_hash: b6de98237ae7
+source_hash: d0c90b67d995
 ---
 
 [Flightline](flightline)
@@ -30,3 +30,5 @@ Make a note of something, [create a link](create-a-link), or try [the Importer](
 
 ![Pasted image 20261204174137.png](../assets/Pasted%20image%2020261204174137.png)
 ![Pasted image 20261204174618.png](../assets/Pasted%20image%2020261204174618.png)
+
+- 
