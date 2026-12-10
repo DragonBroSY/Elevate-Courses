@@ -3,7 +3,7 @@ layout: note
 title: "Elevate — Course Index"
 date: 2026-03-13
 topics: "index, course overview, flight training"
-source_hash: d0c90b67d995
+source_hash: 2a4128b5e4aa
 ---
 
 [Flightline](flightline)
@@ -31,4 +31,11 @@ Make a note of something, [create a link](create-a-link), or try [the Importer](
 ![Pasted image 20261204174137.png](../assets/Pasted%20image%2020261204174137.png)
 ![Pasted image 20261204174618.png](../assets/Pasted%20image%2020261204174618.png)
 
-- 
+- ![Pasted image 20261210145307.png](../assets/Pasted%20image%2020261210145307.png)
+- Insipient spin: transition from entry spin to developed spin
+- Fully developed spin: forces are developed, straight down flight path
+- Recovery:
+	- power-idle (eliminate tail down force, undesired turning tendencies)
+	- elevator forward
+	- ailerons neutral
+	- 
