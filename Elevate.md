@@ -30,4 +30,11 @@ Make a note of something, [[create a link]], or try [the Importer](https://help.
 ![[Pasted image 20261204174137.png]]
 ![[Pasted image 20261204174618.png]]
 
-- 
+- ![[Pasted image 20261210145307.png]]
+- Insipient spin: transition from entry spin to developed spin
+- Fully developed spin: forces are developed, straight down flight path
+- Recovery:
+	- power-idle (eliminate tail down force, undesired turning tendencies)
+	- elevator forward
+	- ailerons neutral
+	- 
