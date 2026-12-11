@@ -37,4 +37,5 @@ Make a note of something, [[create a link]], or try [the Importer](https://help.
 	- power-idle (eliminate tail down force, undesired turning tendencies)
 	- elevator forward
 	- ailerons neutral
+- ![[Min Drag - Max Endurance 0.76 Vg MIT.pdf]]![[Pasted image 20261211164711.png]]
 - 
