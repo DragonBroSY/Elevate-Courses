@@ -40,3 +40,16 @@ Make a note of something, [[create a link]], or try [the Importer](https://help.
 - ![[Min Drag - Max Endurance 0.76 Vg MIT.pdf]]![[Pasted image 20261211164711.png]]
 - ![[Pasted image 20261211170023.png]]
 - ![[Pasted image 20261211170059.png]]
+- ![[Pasted image 20261211171745.png]]
+- 
+## Final Takeaways
+- Scenarios, record yourself teaching count 'ummms', word count matter. 120-center stripes, 80-between stripes
+- 7 Landing Criteria:
+	- stabilized app
+	- touchdown low energy/pitch attitude
+	- precision landing spot
+	- on center
+	- longitudinally aligned
+	- aero braking
+	- xwind correction
+
