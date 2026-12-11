@@ -3,7 +3,7 @@ layout: note
 title: "Elevate — Course Index"
 date: 2026-03-13
 topics: "index, course overview, flight training"
-source_hash: c3c192fd3136
+source_hash: 0c48186a0711
 ---
 
 [Flightline](flightline)
@@ -38,4 +38,5 @@ Make a note of something, [create a link](create-a-link), or try [the Importer](
 	- power-idle (eliminate tail down force, undesired turning tendencies)
 	- elevator forward
 	- ailerons neutral
+- *(Min Drag - Max Endurance 0.76 Vg MIT.pdf)*![Pasted image 20261211164711.png](../assets/Pasted%20image%2020261211164711.png)
 - 
