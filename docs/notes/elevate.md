@@ -3,7 +3,7 @@ layout: note
 title: "Elevate — Course Index"
 date: 2026-03-13
 topics: "index, course overview, flight training"
-source_hash: 8819c3c62991
+source_hash: 92b2a809b9ae
 ---
 
 [Flightline](flightline)
@@ -41,3 +41,16 @@ Make a note of something, [create a link](create-a-link), or try [the Importer](
 - *(Min Drag - Max Endurance 0.76 Vg MIT.pdf)*![Pasted image 20261211164711.png](../assets/Pasted%20image%2020261211164711.png)
 - ![Pasted image 20261211170023.png](../assets/Pasted%20image%2020261211170023.png)
 - ![Pasted image 20261211170059.png](../assets/Pasted%20image%2020261211170059.png)
+- ![Pasted image 20261211171745.png](../assets/Pasted%20image%2020261211171745.png)
+- 
+## Final Takeaways
+- Scenarios, record yourself teaching count 'ummms', word count matter. 120-center stripes, 80-between stripes
+- 7 Landing Criteria:
+	- stabilized app
+	- touchdown low energy/pitch attitude
+	- precision landing spot
+	- on center
+	- longitudinally aligned
+	- aero braking
+	- xwind correction
+
