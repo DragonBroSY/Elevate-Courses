@@ -38,4 +38,5 @@ Make a note of something, [[create a link]], or try [the Importer](https://help.
 	- elevator forward
 	- ailerons neutral
 - ![[Min Drag - Max Endurance 0.76 Vg MIT.pdf]]![[Pasted image 20261211164711.png]]
-- 
+- ![[Pasted image 20261211170023.png]]
+- ![[Pasted image 20261211170059.png]]
